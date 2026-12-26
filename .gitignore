@@ -1,0 +1,6 @@
+*.out
+*.prof
+*.test
+*.exe
+.DS_Store
+bin/
